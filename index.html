@@ -113,6 +113,17 @@ nav a[aria-current=page]{background:var(--forest);color:var(--parch)}
 .pad:nth-child(1){transform:rotate(-.8deg)}.pad:nth-child(2){transform:rotate(.7deg)}
 .pad:nth-child(2) .pin{background:radial-gradient(circle at 35% 32%,#9cc4e6,#5b84a8 50%,#2f4f6e)}
 .pad::before{content:"";position:absolute;left:10px;right:10px;top:-20px;height:34px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='34' viewBox='0 0 30 34'%3E%3Ccircle cx='15' cy='24' r='3.6' fill='%235a3a1c'/%3E%3Cpath d='M15 24 C15 12 11 4 15 3' fill='none' stroke='%236b4423' stroke-width='4.6' stroke-linecap='round'/%3E%3Cpath d='M15 24 C15 12 11 4 15 3' fill='none' stroke='%23c4513b' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") repeat-x center}
+.flash{position:absolute;top:-46px;right:-42px;width:clamp(104px,9vw,128px);z-index:5;pointer-events:none}
+.flash svg{display:block;width:100%;overflow:visible}
+.fstar{transform-box:view-box;transform-origin:50px 50px;animation:fwig 3.2s ease-in-out infinite}
+.ftxt{font:700 17px "Young Serif",Georgia,serif;fill:#283618;letter-spacing:.5px}
+.fray path{animation:fray 1.6s ease-out infinite;opacity:0}.fray path:nth-child(2){animation-delay:.18s}.fray path:nth-child(3){animation-delay:.36s}
+.fglint{animation:fglint 3.2s ease-in-out infinite}
+@keyframes fwig{0%,100%{transform:rotate(-8deg) scale(1)}8%{transform:rotate(6deg) scale(1.12)}16%{transform:rotate(-4deg) scale(1.02)}24%{transform:rotate(3deg) scale(1.06)}32%,92%{transform:rotate(-8deg) scale(1)}55%{transform:rotate(-3deg) scale(1.02)}}
+@keyframes fray{0%{opacity:0;transform:translate(-3px,3px)}25%{opacity:1}70%{opacity:1;transform:translate(2px,-2px)}100%{opacity:0;transform:translate(4px,-4px)}}
+@keyframes fglint{0%,60%,100%{opacity:.85}70%{opacity:.15}}
+@media (max-width:600px){.flash{top:-40px;right:-16px;width:96px}}
+@media (prefers-reduced-motion:reduce){.fstar,.fray path,.fglint{animation:none}.fray path{opacity:1}}
 .pad h2{text-align:center;margin:0 0 14px;font-size:clamp(24px,2.4vw,32px)}
 .pad p{line-height:32px;margin:0;text-align:justify;hyphens:none}
 .pad .btns{justify-content:center}
@@ -477,13 +488,14 @@ footer a{color:var(--honey);margin-right:16px}
 
   <div class="band cork"><div class="wrap pads">
     <div class="pad"><span class="pin l" aria-hidden="true"></span><span class="pin r" aria-hidden="true"></span>
+      <span class="flash" role="img" aria-label="New"><svg viewBox="-12 -12 124 124" aria-hidden="true"><g class="fray" stroke="var(--ln)" stroke-width="3.2" stroke-linecap="round" fill="none"><path d="M96 4 L104 -6"/><path d="M103 22 L112 19"/><path d="M80 -3 L82 -11"/></g><g class="fstar"><path d="M50.0 10.8 L56.6 21.0 L67.2 14.3 L68.6 26.6 L80.2 25.9 L77.6 36.7 L90.3 40.8 L82.0 50.0 L89.8 59.1 L77.1 63.1 L81.4 75.0 L68.9 73.7 L66.9 85.1 L56.6 79.0 L50.0 89.1 L42.8 81.6 L32.2 87.0 L30.1 75.0 L18.0 75.5 L23.0 63.0 L11.6 58.8 L18.6 50.0 L10.3 40.9 L21.0 36.1 L17.8 24.3 L31.5 26.8 L32.5 13.7 L43.0 19.2Z" fill="#c4513b" stroke="var(--ln)" stroke-width="2.6" stroke-linejoin="round" transform="translate(3 4)" opacity=".35"/><path d="M50.0 10.8 L56.6 21.0 L67.2 14.3 L68.6 26.6 L80.2 25.9 L77.6 36.7 L90.3 40.8 L82.0 50.0 L89.8 59.1 L77.1 63.1 L81.4 75.0 L68.9 73.7 L66.9 85.1 L56.6 79.0 L50.0 89.1 L42.8 81.6 L32.2 87.0 L30.1 75.0 L18.0 75.5 L23.0 63.0 L11.6 58.8 L18.6 50.0 L10.3 40.9 L21.0 36.1 L17.8 24.3 L31.5 26.8 L32.5 13.7 L43.0 19.2Z" fill="#DDA15E" stroke="var(--ln)" stroke-width="2.6" stroke-linejoin="round"/><circle cx="50" cy="50" r="24" fill="#FEFAE0" stroke="var(--ln)" stroke-width="2" stroke-dasharray="3 3.4"/><text x="50" y="57" text-anchor="middle" class="ftxt">NEW!</text><path class="fglint" d="M28 33 q4 -7 11 -9" stroke="#fff" stroke-width="3" stroke-linecap="round" fill="none" opacity=".8"/></g></svg></span>
       <h2>Latest Paper</h2>
-      <p>Development of an optical skin phantom for investigating the effect of pigmentation on Asian skin using diffuse reflectance spectroscopy. Proc. SPIE, Tissue Optics and Photonics IV.</p>
+      <p>Development Of An Optical Skin Phantom For Investigating The Effect Of Pigmentation On Asian Skin Using Diffuse Reflectance Spectroscopy. Proc. SPIE, Tissue Optics and Photonics IV.</p>
       <div class="btns"><a class="btn" href="#publications">See publications</a><a class="btn alt" href="#project-4">Read the project</a></div>
     </div>
     <div class="pad"><span class="pin l" aria-hidden="true"></span><span class="pin r" aria-hidden="true"></span>
       <h2>Worked Solutions</h2>
-      <p>Problems from courses that tickled my neurons, written up as a lifebuoy for classmates.</p>
+      <p>Fully worked solutions to my favourite course problems, shared in case they help a fellow student out of a tight spot.</p>
       <div class="btns"><a class="btn" href="#study-notes">Open study notes</a></div>
     </div>
   </div></div>
@@ -536,7 +548,7 @@ footer a{color:var(--honey);margin-right:16px}
   <div class="band"><div class="wrap split snotes" style="align-items:start">
     <div class="just">
       <h2>A compilation of interesting worked solutions</h2>
-      <p>From the courses that have truly tickled my neurons, and with every intention of tossing a lifebuoy to classmates sinking in conceptual quicksand, I’ll be sharing worked solutions here.</p>
+      <p>From the courses that have genuinely intrigued me, and with every intention of tossing a lifebuoy to classmates sinking in conceptual quicksand, I’ll be sharing worked solutions here.</p>
       <p>For the requisite background knowledge and recommended references, please consult the supplementary details on each topic page.</p>
     </div>
     <div class="grid" id="noteCards" style="grid-template-columns:1fr"></div>
