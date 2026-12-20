@@ -84,7 +84,7 @@ projects: [
    {img: 'p2-4', cap: "Receiving the Best Poster award for my research poster."},
    {h: 'The icing on the cake'},
    {p: "The icing on the cake was being awarded the Best Poster Award!!! After months of dedicated work, countless revisions, and overcoming both experimental and analytical challenges, receiving this recognition was incredibly rewarding. It served not only as a personal milestone but also as a reaffirmation of the effort and passion poured into the project. I am truly thankful to the judges, organisers, and everyone who supported me throughout this journey."},
-   {img: 'p2-5', cap: 'My Best Poster certificate.'},
+   {img: 'p2-5', cap: 'Some cool awards.'},
    {h: 'Snippets!'},
    {flip: ['p2-6', 'p2-7', 'p2-8', 'p2-9', 'p2-10'], cap: 'My post-doc Ben and Ahmad popping by my booth, fellow participants of the poster competition, and receiving my award from Asst. Prof. Yang Bo, Director of the Odyssey Leaders in Science Programme.'},
    {refs: [['Y. Zhang et al. “A Dynamic Response Regulator Protein Modulates G-Protein–Dependent Polarity in the Bacterium *Myxococcus xanthus*”. *PLoS Genet.* 8 (2012).', 'https://doi.org/10.1371/journal.pgen.1002872']]}
@@ -112,7 +112,7 @@ projects: [
    {tree: true},
    {img: 'p1-1', cap: 'Fractal trees generated in Python.'},
    {p: "In essence, a fractal tree is a simple branching recipe repeated many times, with subtle tweaks to mimic nature’s quirks. Observing how order emerges from what appears to be Mother Nature’s randomness is truly fascinating, and it has deepened my appreciation for the intricate beauty of fractal patterns in the wild."},
-   {trio: [{img: 'p1-2', cap: ''}, {img: 'p1-3', cap: ''}, {img: 'p1-4', cap: ''}]},
+   {trio: [{img: 'p1-2', cap: ''}, {img: 'p1-3', cap: ''}, {img: 'p1-4', cap: ''}], cap: 'Some cool plots of the data.'},
    {p: "The graphs above illustrate the relationships among key morphological parameters of the *Samanea saman*: total tree height (H), diameter at breast height (DBH) and crown diameter (DC). This study was designed to determine whether strong correlations exist between these variables. All measurements were obtained from specimens grown in Indonesia [2], whose tropical climate closely parallels that of Singapore."},
    {img: 'p1-5', cap: 'My research poster.'},
    {h: 'Research presentation jitters!'},
