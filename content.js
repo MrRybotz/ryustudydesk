@@ -84,7 +84,7 @@ projects: [
    {img: 'p2-4', cap: "Receiving the Best Poster award for my research poster."},
    {h: 'The icing on the cake'},
    {p: "The icing on the cake was being awarded the Best Poster Award!!! After months of dedicated work, countless revisions, and overcoming both experimental and analytical challenges, receiving this recognition was incredibly rewarding. It served not only as a personal milestone but also as a reaffirmation of the effort and passion poured into the project. I am truly thankful to the judges, organisers, and everyone who supported me throughout this journey."},
-   {img: 'p2-5', cap: 'My Best Poster certificate.'},
+   {img: 'p2-5', cap: 'Some cool awards.'},
    {h: 'Snippets!'},
    {flip: ['p2-6', 'p2-7', 'p2-8', 'p2-9', 'p2-10'], cap: 'My post-doc Ben and Ahmad popping by my booth, fellow participants of the poster competition, and receiving my award from Asst. Prof. Yang Bo, Director of the Odyssey Leaders in Science Programme.'},
    {refs: [['Y. Zhang et al. “A Dynamic Response Regulator Protein Modulates G-Protein–Dependent Polarity in the Bacterium *Myxococcus xanthus*”. *PLoS Genet.* 8 (2012).', 'https://doi.org/10.1371/journal.pgen.1002872']]}
