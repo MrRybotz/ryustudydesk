@@ -112,7 +112,7 @@ projects: [
    {tree: true},
    {img: 'p1-1', cap: 'Fractal trees generated in Python.'},
    {p: "In essence, a fractal tree is a simple branching recipe repeated many times, with subtle tweaks to mimic nature’s quirks. Observing how order emerges from what appears to be Mother Nature’s randomness is truly fascinating, and it has deepened my appreciation for the intricate beauty of fractal patterns in the wild."},
-   {trio: [{img: 'p1-2', cap: ''}, {img: 'p1-3', cap: ''}, {img: 'p1-4', cap: ''}]},
+   {trio: [{img: 'p1-2', cap: ''}, {img: 'p1-3', cap: ''}, {img: 'p1-4', cap: ''}], cap: 'Some cool plots of the data.'},
    {p: "The graphs above illustrate the relationships among key morphological parameters of the *Samanea saman*: total tree height (H), diameter at breast height (DBH) and crown diameter (DC). This study was designed to determine whether strong correlations exist between these variables. All measurements were obtained from specimens grown in Indonesia [2], whose tropical climate closely parallels that of Singapore."},
    {img: 'p1-5', cap: 'My research poster.'},
    {h: 'Research presentation jitters!'},

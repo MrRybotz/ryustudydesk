@@ -175,6 +175,7 @@ figcaption{font-size:14.5px;color:var(--soft);margin-top:8px;text-align:justify;
 .row2{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
 .row3{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
 .row2 figure,.row3 figure{margin:0}
+.row3:has(+.rowcap){margin-bottom:8px}main p.rowcap{font-size:14.5px;color:var(--soft);margin:0 0 24px}
 @media(min-width:600px){.row2,.row3{display:flex;align-items:flex-start}.row2>figure,.row3>figure{flex:var(--ar,1) 1 0;min-width:0}}
 
 .banner{position:relative;--bh:clamp(230px,14vw,330px);height:var(--bh);overflow:hidden;background:var(--wall);border-bottom:1px solid var(--ln)}
@@ -707,7 +708,7 @@ const block=b=>{
  if(b.img)return figHTML(b.img,b.cap);
  if(b.pair)return `<div class="row2">${b.pair.map(x=>figHTML(x.img,x.cap)).join('')}</div>`;
  if(b.flip)return flipHTML(b.flip,b.cap);
- if(b.trio)return `<div class="row3">${b.trio.map(x=>figHTML(x.img,x.cap)).join('')}</div>`;
+ if(b.trio)return `<div class="row3">${b.trio.map(x=>figHTML(x.img,x.cap)).join('')}</div>${b.cap?`<p class="rowcap">${rich(b.cap)}</p>`:''}`;
  if(b.link)return `<p><a href="${esc(b.link[1])}">${esc(b.link[0])}</a></p>`;
  if(b.steps)return `<ol class="steps">${b.steps.map((s,i)=>`<li><b class="n">${i+1}</b><div><strong>${esc(s[0])}</strong>${esc(s[1])}</div></li>`).join('')}</ol>`;
  if(b.tree)return `<div class="lab"><svg id="tree" viewBox="0 0 600 280" role="img" aria-label="A fractal tree drawn from the branching rule"></svg><div class="ctrls"><label for="tAng">Angle <input id="tAng" type="range" min="10" max="50" value="26"></label><label for="tRat">Shrink <input id="tRat" type="range" min="55" max="80" value="70"></label><label for="tWind">Wind <input id="tWind" type="range" min="-30" max="30" value="8"></label><label for="tPiv">Split point <input id="tPiv" type="range" min="60" max="100" value="100"></label></div><p style="font-size:14.5px;color:var(--soft);margin:6px 0 0">Try the branching rule yourself: the same few numbers grow very different trees.</p></div>`;
