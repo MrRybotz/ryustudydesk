@@ -149,7 +149,7 @@ nav a[aria-current=page]{background:var(--forest);color:var(--parch)}
 figure{margin:24px 0}
 figure .fr{border-radius:16px;overflow:hidden;background:var(--line)}
 figure img{display:block;width:100%;height:auto}
-figcaption{font-size:14.5px;color:var(--soft);margin-top:8px;max-width:68ch}
+figcaption{font-size:14.5px;color:var(--soft);margin-top:8px;text-align:justify;hyphens:none}
 .missing{display:grid;place-items:center;aspect-ratio:16/9;width:100%;padding:16px;text-align:center;font-size:14px;color:var(--soft);background:repeating-linear-gradient(135deg,var(--card) 0 14px,var(--line) 14px 15px);border:1.5px dashed var(--moss);border-radius:16px}
 .pic .missing{border:0;border-radius:0;aspect-ratio:auto;height:100%;color:var(--parch);background:repeating-linear-gradient(135deg,var(--moss) 0 14px,#6b7841 14px 15px)}
 /* flip file: two hands leafing through a stack of prints */
@@ -175,6 +175,7 @@ figcaption{font-size:14.5px;color:var(--soft);margin-top:8px;max-width:68ch}
 .row2{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
 .row3{grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr))}
 .row2 figure,.row3 figure{margin:0}
+@media(min-width:600px){.row2,.row3{display:flex;align-items:flex-start}.row2>figure,.row3>figure{flex:var(--ar,1) 1 0;min-width:0}}
 
 .banner{position:relative;--bh:clamp(230px,14vw,330px);height:var(--bh);overflow:hidden;background:var(--wall);border-bottom:1px solid var(--ln)}
 .banner svg{position:absolute;inset:0;width:100%;height:100%}
@@ -634,6 +635,7 @@ const figHTML=(name,cap)=>`<figure data-img="${esc(name)}" data-cap="${esc(cap||
 const hydrate=root=>root.querySelectorAll('[data-img]:not([data-done])').forEach(f=>{f.dataset.done=1;const name=f.dataset.img,cap=f.dataset.cap||'',isFig=f.tagName==='FIGURE';
   const holder=isFig?document.createElement('div'):f;if(isFig)holder.className='fr';
   const img=new Image();img.alt=(f.dataset.alt||cap||'').replace(/\*/g,'');img.decoding='async';
+  if(isFig)img.onload=()=>f.style.setProperty('--ar',(img.naturalWidth/img.naturalHeight).toFixed(4));
   img.onerror=()=>{img.remove();const m=document.createElement('div');m.className='missing';m.textContent='Photo to add';holder.appendChild(m)};
   img.src=IMG(name);holder.appendChild(img);
   if(isFig){f.appendChild(holder);if(cap){const c=document.createElement('figcaption');c.innerHTML=rich(cap);f.appendChild(c)}}});
