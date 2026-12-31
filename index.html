@@ -13,7 +13,7 @@
 --forest:#283618;--moss:#606C38;--parch:#FEFAE0;--honey:#DDA15E;--ember:#BC6C25;
 --bg:light-dark(#FEFAE0,#141c0b);--ink:light-dark(#283618,#FEFAE0);--soft:light-dark(#4b5530,#d9d6b8);
 --card:light-dark(#fffdf0,#1e2912);--line:light-dark(#e6e0bd,#34421f);
---wall:light-dark(#f7e8c4,#3a2c1b);--wline:light-dark(#e2c38f,#4c3a24);--ln:light-dark(#6b4423,#1c1208);--leaf:light-dark(#8a9a52,#4f5e2c);--pot:light-dark(#e3b071,#8a5a2b);--pot2:light-dark(#d39a58,#734a22);--coffee:#5a3418;--cream:light-dark(#f6e6bf,#d9c8a0);--brown:light-dark(#8a5a2b,#6a4220);--dish:light-dark(rgba(214,236,243,.85),rgba(170,196,206,.8));--dishside:light-dark(#c6e0e8,#8fb0bb);--agar:light-dark(rgba(247,236,200,.85),rgba(214,200,160,.85));--grass:light-dark(#8c9662,#2c3a1b);
+--wall:light-dark(#f7e8c4,#3a2c1b);--wline:light-dark(#e2c38f,#4c3a24);--ln:light-dark(#6b4423,#1c1208);--leaf:light-dark(#8a9a52,#4f5e2c);--pot:light-dark(#e3b071,#8a5a2b);--pot2:light-dark(#d39a58,#734a22);--coffee:#5a3418;--wax:light-dark(#f3e2ba,#cbb88c);--waxhi:light-dark(#fffaf0,#efe4c6);--cream:light-dark(#f6e6bf,#d9c8a0);--brown:light-dark(#8a5a2b,#6a4220);--dish:light-dark(rgba(214,236,243,.85),rgba(170,196,206,.8));--dishside:light-dark(#c6e0e8,#8fb0bb);--agar:light-dark(rgba(247,236,200,.85),rgba(214,200,160,.85));--grass:light-dark(#8c9662,#2c3a1b);
 --desk:light-dark(#e2ae6f,#6b4422);--desk2:light-dark(#c98f50,#523218);
 --sky1:light-dark(#8fc4dc,#1a2233);--sky2:light-dark(#cfe8ee,#2f3b52);--sky3:light-dark(#f8e2b8,#3a4660);
 --far:light-dark(#c9cd9a,#36432a);--mid:light-dark(#a9b278,#2a361f);--near:light-dark(#606C38,#18220e);--pine:light-dark(#283618,#0c1307);
@@ -352,11 +352,14 @@ footer a{color:var(--honey);margin-right:16px}
           <path d="M60 74 C70 74 72 64 72 54 C72 40 88 40 88 52 C88 62 78 64 74 58" fill="none" stroke="#5b6168" stroke-width="3"/>
           <ellipse cx="26" cy="78" rx="44" ry="11" fill="#4a4f55"/>
           <ellipse cx="26" cy="75" rx="36" ry="7" fill="#6b7178" stroke-width="2"/>
-          <rect x="10" y="2" width="32" height="64" rx="5" fill="var(--paper)"/>
+          <path d="M10 7 V66 H42 V7z" fill="var(--wax)"/>
           <path d="M6 62 H46 V72 Q46 76 42 76 H10 Q6 76 6 72z" fill="#5b6168"/>
           <path d="M10 66 H24" fill="none" stroke="#9aa1a8" stroke-width="2"/>
-          <path d="M26 2 V-8" fill="none" stroke-width="2.5"/>
-          <path d="M12 10 c4 8 8 8 10 0" fill="none" stroke-width="2"/>
+          <!-- melted wax: soft drips running from the rim, with a warm pool around the wick -->
+          <path d="M9 7 V33 C9 39 17 39 17 33 V22 C17 17 21 17 21 21 V25 C21 30 28 30 28 25 V21 C28 17 32 17 32 22 V45 C32 52 43 52 43 45 V7z" fill="var(--waxhi)" stroke-width="2.2"/>
+          <ellipse cx="26" cy="7" rx="17" ry="5.5" fill="var(--waxhi)" stroke-width="2.2"/>
+          <ellipse cx="26" cy="7.5" rx="11" ry="3" fill="var(--honey)" fill-opacity=".55" stroke="none"/>
+          <path d="M26 7 C27 2 25 -3 26 -9" fill="none" stroke-width="2.5"/>
         </g>
         <!-- mug -->
         <g transform="translate(672 500)">
